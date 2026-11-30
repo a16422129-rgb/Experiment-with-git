@@ -1,1 +1,2 @@
 Learning Git Reset
+Understanding soft reset
